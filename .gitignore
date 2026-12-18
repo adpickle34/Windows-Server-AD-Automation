@@ -1,0 +1,19 @@
+# Generated logs
+/Logs/*
+!/Logs/.gitkeep
+
+# Generated reports
+/Reports/*
+!/Reports/.gitkeep
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.log
+*.cache
+
+# Editor configuration
+.vscode/
+
+# PowerShell temporary files
+*.ps1.bak
